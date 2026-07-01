@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6v0203/i/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 員外散騎常侍昌黎韓貞前建德郡丞沃連戍軍主呂安辰夫至道無名故顯名以為真玄寂難辨假幻象以明壞是以如來道以濟萬類大推隨方而拔群溺更陶造品物咸享者也斯實之典御九聖之師光自非刊石荊山真容將來蠹嗟恤於是與沃黎戍軍主呂安辰隊主劉都劉初丹張惠初劉胡堤等七十四人趣府礙三途覬一豪之善有所因感於夷方之右沃黎之西建造私窟是以暉聖容且表微塵之心耳來因果上鐘景明下及蜫蟲不無二聊記年月也玄樞至妙太虛檄文檄陳範悟海淪滅空明定象法敷濟生集為珍大魏景明三年五月九日造尉劉丹使員外散騎常侍昌黎韓貞前建德郡丞沃黎戍軍主呂安辰尉喻使令史國淳于敬隊主劉都隊主張惠初隊主劉初丹賢者劉護堤
+  hash: sha256:0dcceac3978663c4f79954a2c164abb09e2c6023936bf3138b3e7eff4f6ca59a
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 韓貞等造石窟記, id: KR6v0203_I_001-juan-start, juan_n: '001', jhead: 韓貞等造石窟記}
+metadata:
+  title: 韓貞等造石窟記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0004.xml
+    old_id: I01n0004
+hash: sha256:423ca9fc3244f8eeff6d0f9ff8b455e89ff84f306f31ab07be081181bbe10098

@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0203/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0203/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 韓貞等造石窟記
+  identifiers:
+    krp: KR6v0203
+    cbeta: I01n0004
+    cbeta_old_id: I01n0004
+    authorityid: CA0008139
+    json_key: I0004
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0004.xml
+    old_id: I01n0004
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0203_000-I.yaml, hash: 'sha256:f75969cfeb70046070b2ea6983bcb0cc3f3be062074e476c8ef1743b1e258717'}
+  - {seq: 1, filename: KR6v0203_001-I.yaml, hash: 'sha256:dc57e2805ddb96b4bebd675c4689574b784261660f16313b1cd48b8530cbeca1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0203_000-I.markers.yaml, hash: 'sha256:d5fa14c125448908c303f4deb75bfa6c29c6178f2c3d809dbceb0b34c9e0da5f'}
+  - {seq: 1, role: markers, filename: assets/KR6v0203_001-I.markers.yaml, hash: 'sha256:9f8e1cf33152facff4c4d149c0984c93fa60c38520b197653cc831796c09965a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0203_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 272
+  label: 韓貞等造石窟記
+  type: juan
+  level: 1
+hash: sha256:77dcf8798fe8deb5b3ad7ccb2db14e510d0af78b90be3a126f8bbebf0f55ba27

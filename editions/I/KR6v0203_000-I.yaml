@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0203/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 韓貞等造石窟記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0004.xml
+    old_id: I01n0004
+hash: sha256:f75969cfeb70046070b2ea6983bcb0cc3f3be062074e476c8ef1743b1e258717

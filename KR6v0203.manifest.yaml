@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6v0203/v1
+canonical_location: https://kanripo.org/bkk/KR6v0203/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 韓貞等造石窟記
+  identifiers:
+    alt_id:
+    - I01n0004
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0004.xml
+    old_id: I01n0004
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0203_000.yaml, hash: 'sha256:f75969cfeb70046070b2ea6983bcb0cc3f3be062074e476c8ef1743b1e258717'}
+  - {seq: 1, filename: KR6v0203_001.yaml, hash: 'sha256:423ca9fc3244f8eeff6d0f9ff8b455e89ff84f306f31ab07be081181bbe10098'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0203_001.markers.yaml, hash: 'sha256:39972a8dd9690843db52d8a5bf13afbcd8767bcf6bca2bba7708c19dd199994c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0203_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 272
+  label: 韓貞等造石窟記
+  type: juan
+  level: 1
+hash: sha256:0772f8ed994cb589096e9accdaae05ddcac767f60e10affc8e818ca6a8e860f0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
