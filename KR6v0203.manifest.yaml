@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0203_000.yaml, hash: 'sha256:f75969cfeb70046070b2ea6983bcb0cc3f3be062074e476c8ef1743b1e258717'}
-  - {seq: 1, filename: KR6v0203_001.yaml, hash: 'sha256:423ca9fc3244f8eeff6d0f9ff8b455e89ff84f306f31ab07be081181bbe10098'}
+  - {seq: 1, filename: KR6v0203_001.yaml, hash: 'sha256:dc57e2805ddb96b4bebd675c4689574b784261660f16313b1cd48b8530cbeca1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0203_001.markers.yaml, hash: 'sha256:39972a8dd9690843db52d8a5bf13afbcd8767bcf6bca2bba7708c19dd199994c'}
+  - {seq: 0, role: markers, filename: assets/KR6v0203_000.markers.yaml, hash: 'sha256:6d88a5c7771d1a806b362010948b028b697b28bef5b910f8fd3d71da7e8258ef'}
+  - {seq: 1, role: markers, filename: assets/KR6v0203_001.markers.yaml, hash: 'sha256:e821875701954fa0e18e421cdfe359f29074474bc66a046058116e1796bdad77'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 韓貞等造石窟記
   type: juan
   level: 1
-hash: sha256:0772f8ed994cb589096e9accdaae05ddcac767f60e10affc8e818ca6a8e860f0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:dd0d775a89bb6635c0b514895d4628d006c8e79d151e1281d8d316b8cc60026f
